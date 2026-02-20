@@ -1,0 +1,3 @@
+evdev:input:b0003v0543pE667*
+ EVDEV_ABS_00=::1000
+ EVDEV_ABS_01=::1000

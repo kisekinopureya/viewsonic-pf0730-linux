@@ -1,0 +1,35 @@
+# ViewSonic PF0730-E0WW
+# libwacom tablet definition for ViewBoard Notepad / WoodPad 7.5"
+# Place this file in /etc/libwacom/ or /usr/share/libwacom/
+
+[Device]
+# The name should match what `libwacom-list-local-devices` shows for this hardware
+Name=ViewSonic PF0730-E0WW
+
+# Leave ModelName the same or empty if not needed
+ModelName=PF0730-E0WW
+
+# Match the USB vendor/product IDs — update with your device's IDs
+# Run: `lsusb` and find this pad, e.g., "Bus 001 Device 005: ID xxxx:yyyy"
+DeviceMatch=usb|0543|e667
+
+# Since this is a pen tablet with no extra buttons on the pad itself
+Class=PenTablet
+
+# Physical active area in inches (6.4 × 4.0 inches documented)
+Width=6.4
+Height=4.0
+
+# BuiltIn: false because it’s an external tablet
+BuiltIn=false
+
+[Features]
+# The device supports an EMR stylus
+Stylus=true
+
+# No multitouch input reported
+# (unless your kernel/libinput shows a separate touch interface)
+Touch=false
+
+# It does not have pad buttons/touch rings
+Buttons=0
